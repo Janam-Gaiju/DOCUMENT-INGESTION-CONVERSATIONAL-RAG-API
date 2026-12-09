@@ -1,0 +1,12 @@
+ACME Store Policy
+
+Refund policy
+Customers can request a refund within 14 days of purchase. Items must be unused and in their
+original packaging. Refunds are issued to the original payment method within 5 business days.
+
+Shipping policy
+Standard shipping takes 3-5 business days. Express shipping takes 1-2 business days and costs
+an extra $15. Orders over $100 ship free.
+
+Support
+Contact support@acme.example from 9am to 5pm, Monday to Friday.

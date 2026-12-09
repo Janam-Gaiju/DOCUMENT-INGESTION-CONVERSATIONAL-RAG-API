@@ -31,12 +31,14 @@ class Settings(BaseSettings):
     embedding_model: str = "gemini-embedding-001"
     embedding_dimension: int = Field(default=768, gt=0)
     embedding_batch_size: int = Field(default=64, gt=0, le=100)
+    embedding_requests_per_minute: int = Field(default=90, ge=0)
 
     gemini_api_key: SecretStr = SecretStr("")
     gemini_model: str = "gemini-3.5-flash-lite"
     llm_timeout_seconds: int = Field(default=30, gt=0)
     llm_max_attempts: int = Field(default=3, ge=1, le=6)
     llm_retry_base_delay: float = Field(default=1.0, ge=0)
+    llm_retry_max_delay: float = Field(default=65.0, gt=0)
 
     retrieval_top_k: int = Field(default=5, ge=1, le=20)
     retrieval_min_score: float | None = None
@@ -47,6 +49,7 @@ class Settings(BaseSettings):
     booking_draft_ttl_seconds: int = Field(default=3600, gt=0)
 
     max_upload_mb: int = Field(default=10, gt=0)
+    max_chunks_per_document: int = Field(default=400, gt=0)
     default_chunk_size: int = Field(default=500, gt=0)
     default_chunk_overlap: int = Field(default=100, ge=0)
 

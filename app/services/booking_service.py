@@ -30,7 +30,7 @@ logger = logging.getLogger(__name__)
 
 # Cheap gate so ordinary RAG questions never pay for an extraction call.
 BOOKING_HINT = re.compile(r"\b(book|booking|schedule|interview|appointment|reserve)\w*", re.I)
-_EMAIL = TypeAdapter(EmailStr)
+_EMAIL: TypeAdapter[EmailStr] = TypeAdapter(EmailStr)
 _FENCE = re.compile(r"^```(?:json)?\s*|\s*```$", re.I)
 
 FIELD_PROMPTS = {
